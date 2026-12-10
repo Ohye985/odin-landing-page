@@ -1,8 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
-
-body {
+* {
     margin: 0;
     padding: 0;
+}
+body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -17,8 +18,11 @@ body {
 
 /* HEADER */
 .header {
-    /* box-sizing: border-box; */
     background-color: #1F2937;
+}
+.header-container {
+    /* box-sizing: border-box; */
+    margin-top: 20px;
     display: flex;
     justify-content: space-between;
     /* padding: 0 200px; */
@@ -45,6 +49,10 @@ a {
 /* HERO */
 .hero {
     background-color: #1F2937;
+}
+.hero-container {
+    box-sizing: border-box;
+    margin: 60px 0;
     color: #FFFFFF;
     display: flex;
     justify-content: center;
@@ -52,13 +60,13 @@ a {
     gap: 18px;
 }
 
-h2, .description p {
+/* h2, .description p {
     margin: 0;
-}
+} */
 
 .description, .image {
     align-content: center;
-    margin: 60px auto;
+    /* margin: 60px auto; */
 }
 
 h2 {
@@ -71,7 +79,7 @@ h2 {
 
 .description button {
     font-weight: 700;
-    margin-top: 16px;
+    margin-top: 10px;
     padding: 5px 24px;
     background-color: #3882F6;
     color: white;
@@ -80,12 +88,91 @@ h2 {
 
 }
 
-img {
+.hero-container img {
     width: 450px;
     height: 210px;
 }
 
 /* CONTENT */
+
+/* First content */
+h3 {
+    text-align: center;
+    padding-top: 12px;
+    font-size: 32px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.res-container {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0 32px 0;
+    gap: 32px;
+}
+
+.res-container div {
+    text-align: center;
+    width: 150px;
+}
+
+.res-container div img {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+/* Second content */
+.quote {
+    box-sizing: border-box;
+    margin: 0 -180px;
+    padding: 60px 310px;
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote p {
+    /* margin: 0; */
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300px;
+    text-align: justify;
+}
+
+.quote span {
+    font-weight: 700;
+    align-self: flex-end;
+}
+
+/* Third content */
+.action {
+    box-sizing: border-box;
+    margin: 60px 0;
+    padding: 60px 100px;
+    border-radius: 8px;
+    background-color: #3882F6;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+}
+
+h4 {
+    font-size: 22px;
+}
+
+.action span {
+    color: #E5E7EB;
+}
+
+.button {
+    background-color: #3882F6;
+    border: 1px solid #FFFFFF;
+    border-radius: 8px;
+    color: #FFFFFF;
+    padding: 0 40px;
+    font-weight: 700;
+}
 
 
 
